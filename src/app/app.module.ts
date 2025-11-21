@@ -3,10 +3,12 @@ import { BrowserModule } from '@angular/platform-browser';
 
 import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
+import { Viewer3dComponent } from './viewer3d/viewer3d.component';
 
 @NgModule({
   declarations: [
-    AppComponent
+    AppComponent,
+    Viewer3dComponent
   ],
   imports: [
     BrowserModule,
